@@ -1,0 +1,149 @@
+#stage:not(.battle) {background-image:url(origin.png); background-size:cover; background-position:56% center}
+#home {left:26%; width:min(45vw,79vh); gap:min(1.25vh,1vw)}
+#home h1 {
+  font:normal min(9.2vw,15vh)/.9 Georgia,serif;
+  letter-spacing:.075em;
+  text-indent:.075em;
+  text-transform:uppercase;
+  color:#fff9ed;
+  text-align:center;
+  text-shadow:0 0 30px #afa5ff44;
+  margin-bottom:4vh;
+}
+#home h1 span {display:block; color:#88ffe4; letter-spacing:.107em; text-indent:.107em}
+#home .record {font:600 clamp(12px,1vw,20px) system-ui; letter-spacing:.14em; margin-top:1.6vh}
+#home button, #explore button, .expedition button, #dialog[data-view=manual] button {
+  min-width:0;
+  clip-path:none;
+  box-shadow:none;
+  background:linear-gradient(115deg,#16142aec,#120e24de);
+  border:1px solid #b1b1e560;
+  border-radius:12px;
+  padding:0;
+  font:600 14px/1.2 system-ui,sans-serif;
+  letter-spacing:.075em;
+  color:#f0edff;
+}
+#home button {font-size:clamp(13px,1.15vw,24px); height:clamp(38px,6.7vh,86px); width:min(23vw,42vh); min-width:175px}
+#home button::before,#explore button::before,.expedition button::before,#dialog[data-view=manual] button::before {display:none}
+#home .primary,.expedition #dialog .primary,#dialog[data-view=manual] .primary {
+  background:linear-gradient(120deg,#a4ffe2,#51e9db);
+  color:#0e1b31;
+  box-shadow:0 0 26px #39e9ce36;
+  border-color:#c5fff3;
+}
+#home button:hover,.expedition button:hover {border-color:#adffec}
+.expedition #arena {image-rendering:auto}
+#explore {position:absolute; inset:0; pointer-events:none; font:500 14px system-ui; text-shadow:0 2px 6px black}
+#explore button {position:absolute; pointer-events:auto; font-size:12px; height:auto; width:auto; letter-spacing:.045em}
+#explore #edit,#explore #atlas {top:18px; flex-direction:column; gap:0; padding:4px 8px 8px; background:#0b0c21bc}
+#edit {left:18px}
+#atlas {right:18px}
+#edit canvas {width:64px; height:76px}
+#atlas canvas {width:92px; height:76px}
+#explore canvas,#dialog canvas,.expedition #arena {image-rendering:auto}
+.expedition #tools {z-index:2}
+.expedition #pause {position:relative}
+#stage.expedition #tools {right:145px; top:19px}
+#stage.expedition #tools button {border-radius:50%; font-size:20px; width:38px; min-height:38px}
+#stage.expedition #sound,#stage.expedition #screen {display:none}
+#mission,#guardian,#vitals,#news,#interact {position:absolute; left:50%; transform:translateX(-50%); text-align:center}
+#mission {top:24px; width:48%}
+#region {font:normal clamp(19px,2.1vw,33px) Georgia,serif; text-transform:uppercase; letter-spacing:.16em}
+#objective {display:block; margin-top:6px; color:#c8fefa; font-weight:500; font-size:clamp(12px,1.15vw,17px)}
+#guardian {top:20px; width:min(41%,560px); font-weight:bold; text-transform:uppercase; letter-spacing:.15em}
+#guardian div {height:13px; border-radius:16px; border:2px solid #3b0d35; background:linear-gradient(90deg,#ff427c,#ff9149) no-repeat #220922; box-shadow:0 0 0 1px #ff8eaf; margin-top:8px}
+#vitals {width:min(37vw,370px); bottom:22px}
+#genome {display:flex; align-items:center; justify-content:space-between; gap:12px}
+#funds {color:#ffd590; white-space:nowrap; font-size:15px; font-weight:bold}
+#genome canvas {min-width:0; flex:1; height:26px}
+#life {display:flex; gap:3px; border-radius:7px; background:#080918; padding:4px; box-shadow:0 0 0 1px #90e2de88}
+#life span {height:11px; flex:1; border-radius:3px}
+#explore #pulse,#explore #evade {bottom:28px; width:78px; height:78px; border-radius:50%; color:#81fff1; background:radial-gradient(#0b1739 60%,transparent 62%),conic-gradient(#4ee9da var(--ready,0%),#1c2546 0); border:2px solid #77fff733}
+#pulse {right:120px}
+#evade {right:26px}
+#explore #interact {bottom:104px; background:#0b213afb; padding:12px 20px; border-color:#95ffd8; white-space:nowrap}
+#news {bottom:20%; width:max-content; max-width:76vw; color:#fff5be; background:#080720da; border-radius:30px; padding:9px 18px; transition:opacity .3s}
+#news:empty {display:none}
+#stage.expedition #shade {background:#020210b8}
+.expedition #dialog,#dialog[data-view=manual] {
+  --mint:#8bffe3;
+  font:400 16px/1.4 system-ui;
+  color:#edf5ff;
+  background:linear-gradient(145deg,#191831f7,#080a1afa);
+  clip-path:none;
+  border:1px solid #9db5d964;
+  border-radius:24px;
+  box-shadow:0 24px 80px #020111cc;
+  padding:clamp(15px,3vh,30px);
+}
+.expedition #dialog h2,#dialog[data-view=manual] h2 {font:normal clamp(24px,4vh,40px) Georgia,serif; letter-spacing:.12em; text-shadow:none}
+.expedition #dialog p,#dialog[data-view=manual] p {font:400 16px/1.45 system-ui; margin:0}
+.expedition #dialog button,#dialog[data-view=manual] button {font:600 14px system-ui; height:46px; padding:6px 12px; letter-spacing:.035em}
+#dialog[data-view=editor],#dialog[data-view=atlas],#dialog[data-view=shop] {width:min(94vw,800px)}
+#editorGrid {display:grid; grid-template-columns:1fr 1.15fr; width:100%; gap:16px; text-align:left}
+#specimen {position:relative; background:radial-gradient(#1b4356,#0b1021 74%); border:1px solid #85b4ce55; border-radius:18px; min-height:305px}
+#bodyArt {width:100%; height:100%; position:absolute; inset:0}
+#dialog #specimen button {position:absolute; width:40px; height:40px; min-height:0; padding:0; font-size:20px; border:2px solid var(--ink); border-radius:50%; background:#14162cdc; color:var(--ink); transform:translate(-50%,-50%); touch-action:none}
+#dialog .selected,#dialog #specimen button.selected {box-shadow:0 0 0 2px white,0 0 16px #94fff7; z-index:1}
+#inventory {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0}
+#dialog #inventory button,#dialog #stock button {border:1px solid var(--ink); color:var(--ink); padding:5px; font-size:13px; text-transform:none; flex-direction:column; gap:2px; min-height:57px; height:auto}
+#dialog #inventory button {touch-action:none}
+#editorGrid b,#stock b {color:#ffe28d}
+#editorGrid #detail {font-size:14px; min-height:65px; margin-bottom:8px}
+#dialog #recycle {color:#ffc39d; border-color:#ea896f}
+#dialog #recycle:disabled {cursor:auto; filter:none; opacity:.4}
+#dialog #stock {display:grid; grid-template-columns:repeat(3,1fr); gap:10px; width:100%}
+#dialog #stock button {min-height:110px; gap:6px; font-size:15px}
+#stock small {color:#d1d2e7; font-weight:400}
+#network {position:relative; width:100%; height:min(50vh,420px)}
+#network canvas {width:100%; height:100%; position:absolute; inset:0}
+#dialog #network button {position:absolute; transform:translate(-50%,-50%); width:25%; font-size:12px; min-height:0; height:12%; border-radius:22px; white-space:nowrap; padding:0; background:#191735; border-color:var(--ink)}
+#dialog #network button:disabled {opacity:1; color:#adaac3; background:#17162b}
+#dialog #network button.here {background:#92ffdd; color:#18132f; filter:none}
+#dialog #stock button:disabled {opacity:.78; filter:saturate(.6); cursor:default; transform:none}
+#explore #interact {max-width:90vw; white-space:normal}
+#explore #interact small {display:block; text-transform:none; letter-spacing:0; color:#edecff; font-weight:400; font-size:12px; margin-top:3px}
+#explore #interact:disabled {border-color:#ff9e85; color:#ffd2c6; cursor:default}
+#dragPart {position:fixed; pointer-events:none; z-index:10; transform:translate(-50%,-50%); border:1px solid; background:#080f23; padding:8px 12px; border-radius:16px; font:600 14px system-ui}
+@media (max-aspect-ratio:11/10) {
+  #stage:not(.battle) {background-size:auto 62%; background-position:78% top}
+  #home {left:50%; width:90%; top:70%}
+  #home h1 {font-size:min(14vw,8.6dvh); margin-bottom:2vh}
+  #home button {min-height:34px; width:min(66vw,320px); height:5.7dvh; font-size:14px}
+  #home .record {margin-top:1vh; font-size:12px}
+}
+@media(max-width:720px),(max-height:520px) {
+  #home {gap:7px}
+  #explore #edit,#explore #atlas {top:9px; font-size:10px; padding:2px 5px 5px}
+  #edit {left:8px}
+  #atlas {right:8px}
+  #edit canvas,#atlas canvas {width:54px; height:50px}
+  #stage.expedition #tools {top:90px; right:12px}
+  #mission {top:14px; width:54%}
+  #mission #region {font-size:16px}
+  #guardian {font-size:11px; top:14px; width:50%}
+  #explore #pulse,#explore #evade {bottom:85px; width:55px; height:55px; font-size:10px}
+  #pulse {right:78px}
+  #evade {right:12px}
+  #vitals {width:min(70vw,280px); bottom:15px}
+  #dialog #network button {font-size:10px; width:29%}
+  #explore #interact {bottom:152px; width:max-content}
+  #news {bottom:30%; font-size:12px}
+  #dialog #stock {grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:590px) {
+  #editorGrid {grid-template-columns:1fr; gap:10px}
+  #specimen {min-height:240px}
+  #inventory {grid-template-columns:repeat(3,1fr)}
+  #dialog #inventory button {font-size:11px}
+  #editorGrid #detail {min-height:40px}
+}
+@media(max-height:520px) and (orientation:landscape) {
+  #home button {min-height:32px; height:9vh}
+  #home h1 {font-size:12vh; margin-bottom:2vh}
+  #explore #pulse,#explore #evade {bottom:12px}
+  #explore #interact {bottom:75px}
+  #stage.expedition #tools {top:9px; right:85px}
+  #network {min-height:250px}
+}
